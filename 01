@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LISAM</title>
+    <meta charset="UTF-8">
+</head>
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+
+<body>
+    <div style="text-align: center; margin: 20px; padding: 15px; background-color: #4682B4; color: #3333aa;">     <h1>Introdução</h1>  </div>
+</body>
+
+</html>
+
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+
+<head>
+  
+</head>
+
+<body>
+    <div style="text-align: center; margin: 20px; padding: 15px; background-color: #B0C4DE; color: #3333aa;">
+        
+    
+        
+        <h3>Por que esse jogo foi criado?</h3> 
+        
+        <p>Uma ideia de tempos guardada e escondida finalmente teve espaço para ser realizada, tudo por causa de um projeto escolar.</p>
+        
+        <h5>Primeira versão do primeiro mapa</h5>
+        
+        <img src="primeiraversao.jpg" alt="versão 01 do mapa" width="400">
+        
+    </div>
+</body>
+
+<body> 
+     <div style="text-align: left; margin: 20px; padding: 15px; background-color: #87CEFA; color: #3333aa; backgound-position: left; margin: 20px; padding: 15px;"> 
+         <h2> Tudo desdo o começo </h1> 
+         <p> (textao) </p>
+</div>
+</body>
+
+<body> 
+     <div style="text-align: left; margin: 20px; padding: 15px; background-color: #87CEEB; color: #3333aa; backgound-position: left; margin: 20px; padding: 15px;"> 
+         <h2> Mais sobre o jogo/Como o jogo funciona </h1> 
+         <p> (textao) </p>
+</div>
+</body>
+
+<body> 
+     <div style="text-align: left; margin: 20px; padding: 15px; background-color:  #ADD8E6; color: #3333aa; backgound-position: left; margin: 20px; padding: 15px;"> 
+         <h2> Criadora </h1> 
+         <p> (textao) </p>
+</div>
+</body>
