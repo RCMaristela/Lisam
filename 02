@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LISAM - Apresentação do Jogo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f8ff;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section {
+            margin: 30px 0;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .section-intro {
+            background-color: #4682B4;
+            color: white;
+            text-align: center;
+        }
+        
+        .section-why {
+            background-color: #B0C4DE;
+            text-align: center;
+        }
+        
+        .section-beginning {
+            background-color: #87CEFA;
+        }
+        
+        .section-gameplay {
+            background-color: #87CEEB;
+        }
+        
+        .section-creator {
+            background-color: #ADD8E6;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+        }
+        
+        h2 {
+            font-size: 2rem;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .image-container {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .image-caption {
+            font-style: italic;
+            margin-top: 8px;
+            color: #555;
+        }
+        
+        @media (max-width: 768px) {
+            .section {
+                padding: 20px;
+                margin: 20px 0;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Seção de Introdução -->
+        <section class="section section-intro">
+            <h1>LISAM</h1>
+            <p>Um jogo criado com paixão e dedicação</p>
+        </section>
+        
+        <!-- Seção "Por que foi criado" -->
+        <section class="section section-why">
+            <h3>Por que esse jogo foi criado?</h3>
+            <p>Uma ideia de tempos guardada e escondida finalmente teve espaço para ser realizada, tudo por causa de um projeto escolar.</p>
+            
+            <div class="image-container">
+                <img src="primeiraversao.jpg" alt="Primeira versão do primeiro mapa do jogo LISAM">
+                <p class="image-caption">Primeira versão do primeiro mapa</p>
+            </div>
+        </section>
+        
+        <!-- Seção "Tudo desde o começo" -->
+        <section class="section section-beginning">
+            <h2>Tudo desde o começo</h2>
+            <p>O desenvolvimento do LISAM começou como um simples projeto escolar, mas rapidamente se transformou em uma paixão. A ideia inicial era criar um jogo que combinasse elementos de aventura e quebra-cabeças em um mundo único.</p>
+            <p>Os primeiros protótipos foram desenhados à mão, com mapas simples e mecânicas básicas. Com o tempo, o jogo foi evoluindo, ganhando complexidade e personalidade própria.</p>
+            <p>Cada personagem, cada ambiente e cada desafio foi cuidadosamente planejado para criar uma experiência imersiva e memorável para os jogadores.</p>
+        </section>
+        
+        <!-- Seção "Mais sobre o jogo/Como funciona" -->
+        <section class="section section-gameplay">
+            <h2>Mais sobre o jogo / Como o jogo funciona</h2>
+            <p>LISAM é um jogo de aventura 2D com elementos de puzzle e exploração. Os jogadores controlam um personagem principal que deve navegar por diversos ambientes, resolver quebra-cabeças e interagir com personagens secundários para progredir na história.</p>
+            <p>O jogo apresenta:</p>
+            <ul>
+                <li>Mecânicas de puzzle únicas que desafiam o raciocínio lógico</li>
+                <li>Um sistema de diálogo que afeta o desenvolvimento da história</li>
+                <li>Ambientes diversificados, cada um com sua própria atmosfera e desafios</li>
+                <li>Uma trilha sonora original que complementa a experiência</li>
+            </ul>
+            <p>A progressão no jogo é não-linear, permitindo que os jogadores explorem o mundo em seu próprio ritmo e descubram segredos escondidos.</p>
+        </section>
+        
+        <!-- Seção "Criadora" -->
+        <section class="section section-creator">
+            <h2>Criadora</h2>
+            <p>LISAM foi desenvolvido por uma única pessoa, que atuou como programadora, designer, artista e escritora. A paixão por jogos e histórias interativas motivou a criação deste projeto desde o início.</p>
+            <p>O desenvolvimento foi um processo de aprendizado constante, com muitos desafios técnicos e criativos sendo superados ao longo do caminho. Cada aspecto do jogo foi cuidadosamente considerado para garantir uma experiência coesa e envolvente.</p>
+            <p>Este projeto representa não apenas um jogo concluído, mas também uma jornada pessoal de crescimento e realização criativa.</p>
+        </section>
+    </div>
+</body>
+</html>
